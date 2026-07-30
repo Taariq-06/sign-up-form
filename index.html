@@ -40,7 +40,8 @@
                         </p>
                         <p>
                             <label for="pwd">PASSWORD</label>
-                            <input type="password" name="password id=" pwd" required />
+                            <input type="password" name="password id=" pwd" required
+                                pattern=" /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]{8,15}" />
                         </p>
                     </section>
                     <section class="form_right-section">
@@ -54,7 +55,8 @@
                         </p>
                         <p>
                             <label for="confirm_pwd">CONFIRM PASSWORD</label>
-                            <input type="password" name="confirm-password" id="confirm_pwd" required />
+                            <input type="password" name="confirm-password" id="confirm_pwd" required
+                                pattern=" /^(?=.*[a-z])(?=.*[A-Z])(?=.*\d)(?=.*[@.#$!%*?&])[A-Za-z\d@.#$!%*?&]{8,15}/" />
                         </p>
                     </section>
                 </div>

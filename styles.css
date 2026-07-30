@@ -3,66 +3,66 @@
 *,
 *::before,
 *::after {
-  margin: 0;
-  padding: 0;
-  scroll-behavior: smooth;
-  box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    scroll-behavior: smooth;
+    box-sizing: border-box;
 }
 
 body {
-  font-family: "Roboto Mono", sans-serif;
+    font-family: "Roboto Mono", sans-serif;
 }
 
 .container {
-  background-color: #f1faee;
-  display: flex;
-  height: 100vh;
+    background-color: #f1faee;
+    display: flex;
+    height: 100vh;
 }
 
 .left_section {
-  flex: 1;
-  max-width: 40%;
-  position: relative;
+    flex: 1;
+    max-width: 40%;
+    position: relative;
 }
 
 .logo-bg {
-  background-color: #14141479;
-  position: absolute;
-  left: 0;
-  top: 250px;
-  min-width: 620px;
+    background-color: #14141479;
+    position: absolute;
+    left: 0;
+    top: 250px;
+    min-width: 620px;
 }
 
 .logo-bg h1 {
-  font-family: "Michroma", sans-serif;
-  font-size: 4rem;
-  text-align: center;
+    font-family: "Michroma", sans-serif;
+    font-size: 4rem;
+    text-align: center;
 }
 
 .left_section img {
-  min-width: 100%;
-  height: 100%;
-  object-fit: cover;
-  display: block;
+    min-width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
 }
 
 .company_name {
-  color: #f1faee;
+    color: #f1faee;
 }
 
 .right_section {
-  flex: 2;
-  display: flex;
-  flex-direction: column;
-  margin-top: 100px;
+    flex: 2;
+    display: flex;
+    flex-direction: column;
+    margin-top: 100px;
 }
 
 .intro_text {
-  display: flex;
-  flex-direction: column;
-  gap: 2rem;
-  padding-left: 2.5rem;
-  max-width: 75%;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-left: 2.5rem;
+    max-width: 75%;
 }
 
 .intro_text h2:nth-child(2) {
@@ -70,75 +70,79 @@ body {
 }
 
 .form-bg {
-  display: grid;
-  grid-template-columns: 0.5fr 1fr;
-  gap: 0.5rem;
-  padding: 0 2.5rem;
-  padding-top: 1rem;
-  padding-bottom: 2rem;
-  background-color: #ffffff;
-  box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
-  -webkit-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
-  -moz-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    display: grid;
+    grid-template-columns: 0.5fr 1fr;
+    gap: 0.5rem;
+    padding: 0 2.5rem;
+    padding-top: 1rem;
+    padding-bottom: 2rem;
+    background-color: #ffffff;
+    box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    -webkit-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    -moz-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
 }
 
 label {
-  display: block;
+    display: block;
 }
 
 input {
-  padding: 0.5rem 1rem;
-  font-size: inherit;
-  border: 1px solid #959e92;
-  border-radius: 3px;
-  min-width: 300px;
+    padding: 0.5rem 1rem;
+    font-size: inherit;
+    border: 1px solid #959e92;
+    border-radius: 3px;
+    min-width: 300px;
 }
+
 .form_left-section {
-  grid-column: 1;
-  grid-row: 2;
+    grid-column: 1;
+    grid-row: 2;
 }
 
 .form_left-section p,
 .form_right-section p {
-  padding: 0.5rem 0;
+    padding: 0.5rem 0;
 }
 
 .form_right-section {
-  grid-row: 2;
+    grid-row: 2;
 }
+
 .submit-container {
-  padding-left: 2.5rem;
-  padding-top: 2rem;
-  display: flex;
-  flex-direction: column;
-  gap: 1.5rem;
+    padding-left: 2.5rem;
+    padding-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
 }
 
 .submit-container button {
-  border: none;
-  outline: none;
-  background-color: #141414;
-  border-radius: 4px;
-  color: #ffffff;
-  font-family: inherit;
-  padding: 0.75rem 1.5rem;
-  text-align: center;
-  cursor: pointer;
-  max-width: 225px;
-  transition: transform 200ms ease;
-  box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
-  -webkit-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
-  -moz-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    border: none;
+    outline: none;
+    background-color: #141414;
+    border-radius: 4px;
+    color: #ffffff;
+    font-family: inherit;
+    padding: 0.75rem 1.5rem;
+    text-align: center;
+    cursor: pointer;
+    max-width: 225px;
+    transition: transform 200ms ease;
+    box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    -webkit-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
+    -moz-box-shadow: 7px 7px 8px -8px rgba(0, 0, 0, 0.74);
 }
 
 .submit-container button:hover {
-  transform: scale(1.1);
+    transform: scale(1.1);
 }
 
 .submit-container button:focus {
-  border: 1px solid #f1faee;
+    background-color: #f1faee;
+    color: #141414;
+    border: 1px solid #141414;
 }
 
-.submit-container button:user-invalid {
-  border: 1px solid red;
+input:user-invalid {
+    border: 1px solid red;
 }
