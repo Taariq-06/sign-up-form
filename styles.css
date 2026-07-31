@@ -16,7 +16,7 @@ body {
 .container {
     background-color: #f1faee;
     display: flex;
-    height: 100vh;
+    min-height: 100vh;
 }
 
 .left_section {
@@ -29,8 +29,8 @@ body {
     background-color: #14141479;
     position: absolute;
     left: 0;
-    top: 250px;
-    min-width: 620px;
+    right: 0;
+    top: 20%;
 }
 
 .logo-bg h1 {
@@ -40,7 +40,7 @@ body {
 }
 
 .left_section img {
-    min-width: 100%;
+    width: 100%;
     height: 100%;
     object-fit: cover;
     display: block;
@@ -54,7 +54,8 @@ body {
     flex: 2;
     display: flex;
     flex-direction: column;
-    margin-top: 100px;
+    justify-content:flex-start;
+    padding-top: 3.5rem;
 }
 
 .intro_text {
@@ -76,8 +77,7 @@ body {
 
 .form-bg {
     display: grid;
-    grid-template-columns: 0.5fr 1fr;
-    gap: 0.5rem;
+    grid-template-columns: 1fr 1fr;
     padding: 0 2.5rem;
     padding-top: 1rem;
     padding-bottom: 2rem;
@@ -94,9 +94,10 @@ label {
 input {
     padding: 0.5rem 1rem;
     font-size: inherit;
+    font-family: inherit;
     border: 1px solid #959e92;
     border-radius: 3px;
-    min-width: 300px;
+    width: 75%;
 }
 
 .form_left-section {
