@@ -65,7 +65,12 @@ body {
     max-width: 75%;
 }
 
-.intro_text h2:nth-child(2) {
+.intro_text p {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.intro_text p:nth-child(2) {
     margin-bottom: 30px;
 }
 
